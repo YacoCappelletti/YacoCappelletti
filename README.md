@@ -7,8 +7,21 @@ abandono de clientes, conversión y cancelaciones.
 🎯 **Buscando mi primera oportunidad en el mundo de los datos**
 (Analista de Datos, Data Scientist Jr. o roles similares)
 
-🔧 **Skills:** Python · Pandas · NumPy · Scikit-learn · SQL
+🔧 **Skills:** Python · SQL · Machine Learning · Power BI
 
-📁 Mirá mis proyectos fijados abajo 👇
+📁 Mira mis proyectos fijados abajo 👇
 
 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/yaco-cappelletti-arias)
+
+---
+
+### 🛠️ Tech Stack
+
+- **Análisis:** Python, Pandas, NumPy, SciPy
+- **Visualización:** Matplotlib, Seaborn, Plotly, Streamlit, Power BI
+- **Bases de datos:** SQL (PostgreSQL, MySQL), SQLite, modelado relacional
+- **ETL & Automatización:** Scripts Python, APIs, web scraping (BeautifulSoup)
+- **Herramientas:** Jupyter, Git, Docker, Excel avanzado
+
+---
+
