@@ -1,27 +1,26 @@
-## ¡Hola! Soy Yaco Cappelletti 👋
+## Hi! I'm Yaco Cappelletti 👋
 
-Estoy dando mis primeros pasos en el mundo de los datos. Construyo proyectos
-de Machine Learning que resuelven problemas de negocio reales: predicción de
-abandono de clientes, conversión y cancelaciones.
+I'm taking my first steps in the world of data. I build Machine Learning
+projects that solve real business problems: customer churn, conversion,
+and cancellation prediction.
 
-🎯 **Buscando mi primera oportunidad en el mundo de los datos**
-(Analista de Datos, Data Scientist Jr. o roles similares)
+🎯 **Looking for my first opportunity in the data field**
+(Data Analyst, Junior Data Scientist, or similar roles)
 
 🔧 **Skills:** Python · SQL · Machine Learning · Power BI
 
-📁 Mira mis proyectos fijados abajo 👇
+📁 Check out my pinned projects below 👇
 
-📫 Contacto: [LinkedIn](https://www.linkedin.com/in/yaco-cappelletti-arias)
+📫 Contact: [LinkedIn](https://www.linkedin.com/in/yaco-cappelletti-arias)
 
 ---
 
 ### 🛠️ Tech Stack
 
-- **Análisis:** Python, Pandas, NumPy, SciPy
-- **Visualización:** Matplotlib, Seaborn, Plotly, Streamlit, Power BI
-- **Bases de datos:** SQL (PostgreSQL, MySQL), SQLite, modelado relacional
-- **ETL & Automatización:** Scripts Python, APIs, web scraping (BeautifulSoup)
-- **Herramientas:** Jupyter, Git, Docker, Excel avanzado
+- **Data Analysis:** Python, Pandas, NumPy, SciPy
+- **Visualization:** Matplotlib, Seaborn, Plotly, Streamlit, Power BI
+- **Databases:** SQL (PostgreSQL, MySQL), SQLite, relational modeling
+- **ETL & Automation:** Python Scripts, APIs, web scraping (BeautifulSoup)
+- **Tools:** Jupyter, Git, Docker, Advanced Excel
 
 ---
-
