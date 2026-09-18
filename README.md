@@ -19,8 +19,8 @@ and cancellation prediction.
 
 - **Data Analysis:** Python, Pandas, NumPy, SciPy
 - **Visualization:** Matplotlib, Seaborn, Plotly, Streamlit, Power BI
-- **Databases:** SQL (PostgreSQL, MySQL), SQLite, relational modeling
+- **Databases:** SQL (PostgreSQL, MySQL), relational modeling
 - **ETL & Automation:** Python Scripts, APIs, web scraping (BeautifulSoup)
-- **Tools:** Jupyter, Git, Docker, Advanced Excel
+- **Tools:** Jupyter, Git, Docker, Excel
 
 ---
