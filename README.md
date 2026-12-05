@@ -7,18 +7,18 @@ and cancellation prediction.
 🎯 **Looking for my first opportunity in the data field**
 (Data Analyst, Junior Data Scientist, or similar roles)
 
-🔧 **Skills:** Python · SQL · Machine Learning · Power BI
+🔧 **Skills:** Python · SQL · Machine Learning
 
 📁 Check out my pinned projects below 👇
 
-📫 Contact: [LinkedIn](https://www.linkedin.com/in/yaco-cappelletti-arias)
+📫 Contact: [LinkedIn](https://www.linkedin.com/in/yaco-cappelletti-arias) · [yacocappelletti@gmail.com](mailto:yacocappelletti@gmail.com)
 
 ---
 
 ### 🛠️ Tech Stack
 
 - **Data Analysis:** Python, Pandas, NumPy, SciPy
-- **Visualization:** Matplotlib, Seaborn, Plotly, Streamlit, Power BI
+- **Visualization:** Matplotlib, Seaborn, Plotly, Streamlit
 - **Databases:** SQL (PostgreSQL, MySQL), relational modeling
 - **ETL & Automation:** Python Scripts, APIs, web scraping (BeautifulSoup)
 - **Tools:** Jupyter, Git, Docker, Excel
